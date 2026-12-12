@@ -4,3 +4,11 @@ int main(){
     printf("\nHello World");
     return 0;
 }
+
+
+#include <stdio.h>
+int main(){
+    int rahim = 100;
+    printf("%d",rahim);
+    return 0;
+}

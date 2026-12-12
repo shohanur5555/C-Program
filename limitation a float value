@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main(){
+    //limitation a float value
+    float a = 20000.4155452542544;
+    printf("%f", a);
+    //it can work with 6 digit after "." sign.
+    
+    return 0;
+}

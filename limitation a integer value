@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main(){
+    //limitation a integer value
+    int a = 2000000000;
+    printf("%d", a);
+    //it can work with 10 digit.
+    
+    return 0;
+}

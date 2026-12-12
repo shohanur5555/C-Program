@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main(){
+    //limitation a long long integer value
+    long long int a = 2000000000000000000;
+    printf("%lld", a);
+    //it can work with 19 digit.
+    
+    return 0;
+}

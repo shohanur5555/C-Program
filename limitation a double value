@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main(){
+    //limitation a double value
+    double a = 20.123456789123;
+    printf("%0.15lf", a);
+    //it can work in 15 digit with both side.
+    
+    return 0;
+}

@@ -8,3 +8,14 @@ int main(){
     printf("%d",sum);
     return 0;
 }
+
+
+#include<stdio.h>
+int main(){
+    //devided of two numbers
+    int a,b;
+    scanf("%d %d", &a,&b);
+    float dvd = a*1.0/b;
+    printf("%f",dvd);
+    return 0;
+}

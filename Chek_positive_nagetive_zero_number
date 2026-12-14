@@ -1,0 +1,17 @@
+#include<stdio.h>
+int main(){
+    // You need to take one integer value as input and tell if the value is positive or negative or zero.
+
+    int number;
+    scanf("%d",&number);
+
+    if(number>0){
+        printf("positive");
+    }
+    else if(number == 0){
+        printf("zero");
+    }
+    else{
+        printf("negative");
+    }
+}

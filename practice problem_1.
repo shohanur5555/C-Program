@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main(){
+    // You need to take two integer values as input and show the summation, subtraction, multiplication and division in the given format below.
+
+
+    int a,b;
+    scanf("%d %d",&a,&b);
+    int sum = a+b;
+    int subtracton = a-b;
+    int multiplication = a*b;
+    float division = a*1.0/b;
+
+    printf("%d + %d = %d",a,b,sum);
+    printf("\n%d - %d = %d",a,b,subtracton);
+    printf("\n%d * %d = %d",a,b,multiplication);
+    printf("\n%d / %d = %0.2f", a,b,division);
+    return 0;
+}

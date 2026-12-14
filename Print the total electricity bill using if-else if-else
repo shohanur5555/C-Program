@@ -1,0 +1,32 @@
+#include<stdio.h>
+int main(){
+//     Description:
+// Take the total electricity consumption (in units) as input
+// and calculate the electricity bill based on the given rates.
+
+// - 0 to 100 units: 5 taka per unit.
+// - 101 to 200 units: 7 taka per unit.
+// - More than 200 units: 10 taka per unit.
+
+
+
+    int value;
+    int unit;
+    scanf("%d",&unit);
+    
+    
+
+    if(unit<=100){
+        value = 5;
+    }
+    else if(unit<=200){
+        value = 7;
+    }
+    else{
+        value = 10;
+    }
+    int bill = value*unit;
+    printf("Your Current Bill is :- %d",bill);
+
+    return 0;
+}

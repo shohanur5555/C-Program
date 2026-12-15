@@ -34,3 +34,16 @@ int main(){
     }
 
 }
+
+
+// multiplucation
+#include<stdio.h>
+int main(){
+    int number;
+    scanf("%d",&number);
+
+    for(int i=1;i<=number;i++){
+        int mult = number*i;
+        printf("%d x %d = %d\n",number,i,mult);
+    }
+}

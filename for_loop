@@ -47,3 +47,23 @@ int main(){
         printf("%d x %d = %d\n",number,i,mult);
     }
 }
+
+
+// factorial
+#include<stdio.h>
+int main(){
+    int number;
+    scanf("%d",&number);
+    int factorial = 1;
+
+    for(int i=1;i<=number;i++){
+        factorial = i*factorial;
+       
+        
+    }
+    printf("%d",factorial);
+
+    
+
+
+}

@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main(){
+    int number;
+    scanf("%d",&number);
+
+    int count = 0;
+    for(;number>0;number=number/10){
+            
+            count = count + 1;
+        
+    }
+    printf("%d", count);
+
+}

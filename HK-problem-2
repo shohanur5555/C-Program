@@ -1,0 +1,14 @@
+//Take two integers A and B as input and output their summation.
+int main() {
+
+    int number1;
+    int number2;
+    
+    
+    scanf("%d %d",&number1,&number2);
+    int summation=number1+number2;
+    
+    printf("%d",summation);
+       
+    return 0;
+}
